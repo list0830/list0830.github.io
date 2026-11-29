@@ -17,7 +17,7 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 # About Me
-I'm a fourth year Ph.D student from the College of Information Science & Electronic Engineering, Zhejiang University. My research interests include model compression (typically vector quantization) and edge accelerators. Currently, I'm investigating QAT for large foundation models and inference infra for world-action models.
+I'm a fourth year Ph.D student from the College of Information Science & Electronic Engineering, Zhejiang University. My research interests include model compression (typically vector quantization) and edge accelerators. Currently, I'm investigating Robotic-Use Agents and Low-bit Training.
 
 I'm fortunate to be advised by [Prof. Haibin Shen](https://person.zju.edu.cn/en/7fj86kj). Currently, I'm a research intern at Robbyant, mentored by [Prof. Yinghao Xu](https://justimyhxu.github.io/) and [Dr. Zifan Shi](https://vivianszf.github.io/). I'm also working closely with [Prof. Haotong Qin](https://htqin.github.io/) and [Prof. Chaojian Li](https://licj15.github.io/). I used to be a research intern at VIVO Mobile Communication. 
 
@@ -118,8 +118,10 @@ Juncan Deng, **Shuaiting Li**, Zeyu Wang, Hong Gu, Kedong Xu, Kejie Huang
 - ``Arxiv`` [Efficiency meets fidelity: A novel quantization framework for stable diffusion](https://arxiv.org/abs/2412.06661), **Shuaiting Li**, Juncan Deng, Zeyu Wang, Kedong Xu, Rongtao Deng, Hong Gu, Haibin Shen, Kejie Huang
 - ``TCAS-II`` [Ews: An energy-efficient cnn accelerator with enhanced weight stationary dataflow](https://ieeexplore.ieee.org/abstract/document/10415881), Chengxuan Wang, Zongsheng Wang, **Shuaiting Li**, Yuanming Zhang, Haibin Shen, Kejie Huang.
 - ``GRSL`` [Cross-modal adaptation for object detection in thermal infrared remote sensing imagery](https://ieeexplore.ieee.org/abstract/document/10835167), Zeyu Wang, **Shuaiting Li**, Kejie Huang.
+- ``ESSRC`` [A 28nm 105.4 TOPS/W Via-Programmed Digital Compute-in-ROM Accelerator With In-Cell Multiplication and Trimmed Adder Tree](https://ieeexplore.ieee.org/abstract/document/11781878), Minghan Jiang, Xinran Li, Jianan Pan, **Shuaiting Li**, Haibin Shen, Kejie Huang.
 - ``ISCAS`` [A 1FeFET-1T-1C based Compute-in-Memory Macro with Capacitor Reused Pipeline SAR ADC](https://ieeexplore.ieee.org/abstract/document/11043876/), Minghan Jiang, Rui Xiao, Xinran Li, **Shuaiting Li**, Xiaolei Zhu, Yishu Zhang, Haibin Shen, Kejie Huang.
 - ``TCASAI`` [RARPIM: A Robust and Adaptive 1FeFET-1T-1C based Compute-in-Memory Macro with Capacitor Reused Pipeline SAR ADC](https://ieeexplore.ieee.org/abstract/document/11402902/), Minghan Jiang, Rui Xiao, Xinran Li, **Shuaiting Li**, Xiaolei Zhu, Yishu Zhang, Haibin Shen, Kejie Huang.
+- ``Arxiv`` [WorldMemBench: A comprehensive benchmark for memory of video world models](https://arxiv.org/abs/2610.19063), Nan Zhou, Jianxiong Gao, Qiuyu Wang, Wen Wang, Jiahao Wang, Yufeng Yuan, Shuaiting Li, Hao Ouyang, Yujun Shen, Weiming Lu, Jun Xiao, Yueting Zhuang, Yongliang Shen
 
 # 📖 Educations
 - *2023.09 - now*, PhD student, College of information science & electronic engineering, Zhejiang University
@@ -127,3 +129,4 @@ Juncan Deng, **Shuaiting Li**, Zeyu Wang, Hong Gu, Kedong Xu, Kejie Huang
 
 # 💻 Internships
 - *2024.03 - 2025.9, Research intern at VIVO Mobile Communication, China.
+- *2025.10 - now, Research intern at Robbyant.
