@@ -21,6 +21,8 @@ I'm a fourth year Ph.D student from the College of Information Science & Electro
 
 I'm fortunate to be advised by [Prof. Haibin Shen](https://person.zju.edu.cn/en/7fj86kj). Currently, I'm a research intern at Robbyant, mentored by [Prof. Yinghao Xu](https://justimyhxu.github.io/) and [Dr. Zifan Shi](https://vivianszf.github.io/). I'm also working closely with [Prof. Haotong Qin](https://htqin.github.io/) and [Prof. Chaojian Li](https://licj15.github.io/). I used to be a research intern at VIVO Mobile Communication. 
 
+[Download CV (PDF)](/assets/resume_english.pdf)
+
 # 🔥 News
 - *2026.09*: 🎉 DSAQuant is accepted by NeurIPS 2026.
 - *2026.07*: 🎉 Lingbot-VA2.0 is released!
