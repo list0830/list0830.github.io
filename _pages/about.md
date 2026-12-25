@@ -118,12 +118,13 @@ Juncan Deng, **Shuaiting Li**, Zeyu Wang, Hong Gu, Kedong Xu, Kejie Huang
 </div>
 
 - ``Arxiv`` [Efficiency meets fidelity: A novel quantization framework for stable diffusion](https://arxiv.org/abs/2412.06661), **Shuaiting Li**, Juncan Deng, Zeyu Wang, Kedong Xu, Rongtao Deng, Hong Gu, Haibin Shen, Kejie Huang
+- ``Arxiv`` [TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models](https://arxiv.org/abs/2612.35525), Yufeng Yuan*, **Shuaiting*** Li, Jiahao Wang, Jingye Chen, Qiuyu Wang, Hao Ouyang, Yujun Shen, Haibin Shen, Yao Yao
+- ``ICLR 2027`` [WorldMemBench: A comprehensive benchmark for memory of video world models](https://arxiv.org/abs/2610.19063), Nan Zhou, Jianxiong Gao, Qiuyu Wang, Wen Wang, Jiahao Wang, Yufeng Yuan, Shuaiting Li, Hao Ouyang, Yujun Shen, Weiming Lu, Jun Xiao, Yueting Zhuang, Yongliang Shen
 - ``TCAS-II`` [Ews: An energy-efficient cnn accelerator with enhanced weight stationary dataflow](https://ieeexplore.ieee.org/abstract/document/10415881), Chengxuan Wang, Zongsheng Wang, **Shuaiting Li**, Yuanming Zhang, Haibin Shen, Kejie Huang.
 - ``GRSL`` [Cross-modal adaptation for object detection in thermal infrared remote sensing imagery](https://ieeexplore.ieee.org/abstract/document/10835167), Zeyu Wang, **Shuaiting Li**, Kejie Huang.
 - ``ESSRC`` [A 28nm 105.4 TOPS/W Via-Programmed Digital Compute-in-ROM Accelerator With In-Cell Multiplication and Trimmed Adder Tree](https://ieeexplore.ieee.org/abstract/document/11781878), Minghan Jiang, Xinran Li, Jianan Pan, **Shuaiting Li**, Haibin Shen, Kejie Huang.
 - ``ISCAS`` [A 1FeFET-1T-1C based Compute-in-Memory Macro with Capacitor Reused Pipeline SAR ADC](https://ieeexplore.ieee.org/abstract/document/11043876/), Minghan Jiang, Rui Xiao, Xinran Li, **Shuaiting Li**, Xiaolei Zhu, Yishu Zhang, Haibin Shen, Kejie Huang.
 - ``TCASAI`` [RARPIM: A Robust and Adaptive 1FeFET-1T-1C based Compute-in-Memory Macro with Capacitor Reused Pipeline SAR ADC](https://ieeexplore.ieee.org/abstract/document/11402902/), Minghan Jiang, Rui Xiao, Xinran Li, **Shuaiting Li**, Xiaolei Zhu, Yishu Zhang, Haibin Shen, Kejie Huang.
-- ``Arxiv`` [WorldMemBench: A comprehensive benchmark for memory of video world models](https://arxiv.org/abs/2610.19063), Nan Zhou, Jianxiong Gao, Qiuyu Wang, Wen Wang, Jiahao Wang, Yufeng Yuan, Shuaiting Li, Hao Ouyang, Yujun Shen, Weiming Lu, Jun Xiao, Yueting Zhuang, Yongliang Shen
 
 # 📖 Educations
 - *2023.09 - now*, PhD student, College of information science & electronic engineering, Zhejiang University
